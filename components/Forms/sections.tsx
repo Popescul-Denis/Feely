@@ -199,7 +199,7 @@ export const ProfilePage = () => {
       <ProfileImageForm />
       <div className='flex flex-row items-center mt-6'>
         <NavigationCard title="PROPRIUL TAU JURNAL" description="Noteaza-ti trairile, gandurile, sentimentele sau orice altceva doresti sa impartasesti intr-un jurnal pe care doar tu il poti accesa." link="/journal-page" icon='/icons/journal-icon.png' tag='jurnal' />
-        <NavigationCard title="FEELY AI" description="Incepe o conversatie cu un agent AI specializat care sa iti analizeze starea si cu care poti discuta" link="/" icon='/icons/feely-ai-icon-gray.png' tag='feely ai' />
+        <NavigationCard title="FEELY AI" description="Incepe o conversatie cu un agent AI specializat care sa iti analizeze starea si cu care poti discuta" link="/feely-ai" icon='/icons/feely-ai-icon-gray.png' tag='feely ai' />
         <NavigationCard title="RAPOARTELE EMOTIVE" description="Observa-ti comportamentul si starea emotionala prin analizarea proprie a rapoartelor noastre asupra ta." link="/" icon='/icons/report-icon-gray.png' tag='rapoarte' />
         <NavigationCard title="CALENDARUL SENTIMENTELOR" description="Urmareste-ti progresul cu ajutorul unui calendar si descopera prin ce schimbari ai trecut. " link="/" icon='/icons/calendar-icon.png' tag='calendar' />
       </div>
